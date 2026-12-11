@@ -1,0 +1,17 @@
+{
+  "client_id": "https://hernobeliezh.github.io/blingo-oauth/blingo-elevenlabs-oauth-client.json",
+  "client_name": "BlinGo",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1:41267/elevenlabs/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech flows"
+}
